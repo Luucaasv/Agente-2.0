@@ -6,8 +6,8 @@ rem ===== SETTINGS (edit these) =====
 set "PORT=8000"
 set "OLLAMA_URL=http://127.0.0.1:11434"
 set "NUM_CTX=32768"
-set "DEFAULT_TEXT_MODEL=qwen3:14b"
-set "DEFAULT_VISION_MODEL=qwen3-vl:30b-a3b-instruct-q4_K_M"
+set "DEFAULT_TEXT_MODEL=gemma4-gpu"
+set "DEFAULT_VISION_MODEL=gemma4-gpu"
 rem =================================
 
 if not exist "venv\Scripts\python.exe" (

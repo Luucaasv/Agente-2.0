@@ -72,8 +72,11 @@ environment variables:
 | `PORT`                 | `8000`                               | Port the app listens on                       |
 | `OLLAMA_URL`           | `http://127.0.0.1:11434`             | Ollama server (can be another Tailscale PC)   |
 | `NUM_CTX`              | `32768`                              | Context window; bigger uses more VRAM         |
-| `DEFAULT_TEXT_MODEL`   | `qwen3:14b`                          | Model selected on first load                  |
-| `DEFAULT_VISION_MODEL` | `qwen3-vl:30b-a3b-instruct-q4_K_M`   | Model the app switches to for images          |
+| `DEFAULT_TEXT_MODEL`   | `gemma4-gpu`                         | Model selected on first load                  |
+| `DEFAULT_VISION_MODEL` | `gemma4-gpu`                         | Model the app switches to for images          |
+
+`gemma4-gpu` handles both text and images, so attaching an image doesn't
+switch models (and doesn't wait for another model to load).
 
 There are also a few optional variables: `SYSTEM_PROMPT` (used when no role
 is selected), `APP_PASSWORD`, `PASSWORD_FILE`, `PRESETS_FILE`, `USERS_FILE`, `CHATS_DB` and
